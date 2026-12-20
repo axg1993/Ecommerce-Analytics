@@ -28,9 +28,6 @@ These figures are descriptive results from the supplied notebook's saved executi
 
 The following charts were recovered from the original notebook's saved outputs. Monetary amounts are Brazilian reais (BRL); dollar symbols in the original chart labels are not USD conversions.
 
-### Order value trend
-![Average order value trend](images/aov_trend.png)
-
 ### Revenue performance
 ![Revenue performance](images/revenue_performance.png)
 
@@ -57,7 +54,7 @@ The following charts were recovered from the original notebook's saved outputs. 
 | [analytical_views.sql](analytical_views.sql) | Supplemental analytical views for the notebook |
 | [requirements.txt](requirements.txt) | Python dependencies |
 | [data/README.md](data/README.md) | Dataset acquisition instructions |
-| [images/](images/) | Six original analytical chart exports |
+| [images/](images/) | Five original analytical chart exports |
 
 ## Reproduction
 
